@@ -1,0 +1,20 @@
+{
+  "name": "community-garden-plot-map-template",
+  "version": "1.0.0",
+  "description": "Offline-first, print-friendly community garden plot map, assignment, watering rota, and accessible-bed template.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "community-garden",
+    "allotment",
+    "plot-map",
+    "accessibility",
+    "print"
+  ],
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC"
+}

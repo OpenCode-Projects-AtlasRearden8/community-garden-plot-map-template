@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sparrow Lane Community Garden - Plot Map 2026</title>
+    <meta
+      name="description"
+      content="A print-friendly community garden plot map with assignments, watering rota, and accessible raised beds."
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/print.css" media="print" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <p class="eyebrow">Community garden plot map</p>
+        <h1 id="garden-name">Sparrow Lane Community Garden</h1>
+        <p class="lede" id="garden-intro">
+          A shared plot map for members and volunteer coordinators.
+        </p>
+
+        <dl class="meta">
+          <div>
+            <dt>Season</dt>
+            <dd id="garden-season">2026</dd>
+          </div>
+          <div>
+            <dt>Location</dt>
+            <dd id="garden-location">Sparrow Lane, Millbrook</dd>
+          </div>
+          <div>
+            <dt>Last updated</dt>
+            <dd id="garden-updated">2026-04-12</dd>
+          </div>
+        </dl>
+
+        <div class="header-actions no-print">
+          <button type="button" id="print-button">Print this map</button>
+          <p class="hint">
+            To update the garden, edit <code>assets/js/data.js</code> and reload
+            this page.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="wrap">
+        <section class="section" aria-labelledby="summary-heading">
+          <h2 id="summary-heading">Garden at a glance</h2>
+          <ul id="summary" class="stats" aria-label="Plot totals">
+            <li class="stat stat--total">
+              <span class="stat__value">24</span>
+              <span class="stat__label">Total plots</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section" aria-labelledby="map-heading">
+          <div class="section-heading">
+            <h2 id="map-heading">Plot map</h2>
+            <p class="section-note no-print">
+              Hover or focus a plot to hear its details read by a screen reader.
+              The assignments table below repeats everything in text.
+            </p>
+          </div>
+
+          <div class="map-layout">
+            <figure class="map-figure">
+              <svg
+                id="garden-map"
+                viewBox="0 0 1000 640"
+                role="img"
+                aria-labelledby="map-title map-desc"
+              >
+                <title id="map-title">Community garden plot map</title>
+                <desc id="map-desc">
+                  A map of the garden plots. Enable JavaScript to render the
+                  interactive plot map, or use the assignments table below.
+                </desc>
+              </svg>
+              <figcaption>
+                Plot numbers appear in each bed. ACC marks an accessible raised
+                bed. The tool shed, water butts, herb spiral, bench, compost
+                bays, and shared orchard corner are shown as shared facilities.
+              </figcaption>
+            </figure>
+
+            <div class="map-side">
+              <h3 id="legend-heading">Legend</h3>
+              <ul
+                id="map-legend"
+                class="legend"
+                aria-labelledby="legend-heading"
+              >
+                <li class="legend__item legend__item--assigned">
+                  <span class="legend__swatch" aria-hidden="true"></span>
+                  <span>Assigned</span>
+                </li>
+                <li class="legend__item legend__item--available">
+                  <span class="legend__swatch" aria-hidden="true"></span>
+                  <span>Available</span>
+                </li>
+                <li class="legend__item legend__item--resting">
+                  <span class="legend__swatch" aria-hidden="true"></span>
+                  <span>Resting</span>
+                </li>
+                <li class="legend__item legend__item--communal">
+                  <span class="legend__swatch" aria-hidden="true"></span>
+                  <span>Communal</span>
+                </li>
+                <li class="legend__item legend__item--accessible">
+                  <span class="legend__badge" aria-hidden="true">ACC</span>
+                  <span>Accessible raised bed</span>
+                </li>
+                <li class="legend__item legend__item--feature">
+                  <span
+                    class="legend__swatch legend__swatch--feature"
+                    aria-hidden="true"
+                  ></span>
+                  <span>Shared facility</span>
+                </li>
+              </ul>
+
+              <div class="coordinators">
+                <h3>Who to ask</h3>
+                <ul id="garden-coordinators">
+                  <li>Site coordinator: Rosa</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <noscript>
+            <p class="notice">
+              This template uses JavaScript to draw the map and tables. If you
+              are reading a printed copy, the assignments and watering rota
+              below are complete. To use the live page, enable JavaScript in
+              your browser.
+            </p>
+          </noscript>
+        </section>
+
+        <section id="assignments" class="section" aria-labelledby="assignments-heading">
+          <div class="section-heading">
+            <h2 id="assignments-heading">Plot assignments</h2>
+            <p class="section-note">
+              A text version of the map, sorted by plot number. Use a screen
+              reader or print this table instead of the drawing.
+            </p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <caption>
+                Plot assignments for the 2026 season
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Plot</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Holder</th>
+                  <th scope="col">Crop</th>
+                  <th scope="col">Watering</th>
+                  <th scope="col">Access</th>
+                  <th scope="col">Notes</th>
+                </tr>
+              </thead>
+              <tbody id="assignments-body">
+                <tr>
+                  <th scope="row">A1</th>
+                  <td><span class="pill pill--assigned">Assigned</span></td>
+                  <td>Priya</td>
+                  <td>Tomatoes, basil</td>
+                  <td>Mon/Thu AM</td>
+                  <td>Accessible raised bed</td>
+                  <td>Raised bed with a 1.2 m turning space at the gate end.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="two-col">
+          <section
+            id="accessible"
+            class="section card"
+            aria-labelledby="accessible-heading"
+          >
+            <h2 id="accessible-heading">Accessible beds</h2>
+            <p>
+              <span id="accessible-count">4</span> beds are raised and reserved
+              for members with limited mobility. Keep the path alongside them
+              clear.
+            </p>
+            <ul id="accessible-list" class="stack-list">
+              <li>
+                <strong>A1 - Priya</strong>
+                <span class="bed-detail">Tomatoes, basil | watering: Mon/Thu AM</span>
+                <span class="bed-note">Raised bed with a 1.2 m turning space at the gate end.</span>
+              </li>
+            </ul>
+          </section>
+
+          <section
+            id="available"
+            class="section card"
+            aria-labelledby="available-heading"
+          >
+            <h2 id="available-heading">Plots available now</h2>
+            <p class="section-note">
+              Contact the membership coordinator to claim a plot.
+            </p>
+            <ul id="available-list" class="stack-list">
+              <li><strong>A3</strong><span>Available from May. Partial shade after 3pm.</span></li>
+            </ul>
+          </section>
+        </div>
+
+        <section id="watering" class="section" aria-labelledby="watering-heading">
+          <div class="section-heading">
+            <h2 id="watering-heading">Watering rota</h2>
+            <p class="section-note">
+              Water only the plots listed for your day. Empty cans go back under
+              the water butts.
+            </p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <caption>
+                Weekly watering rota
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Day</th>
+                  <th scope="col">Time</th>
+                  <th scope="col">Team</th>
+                  <th scope="col">Lead</th>
+                  <th scope="col">Plots</th>
+                </tr>
+              </thead>
+              <tbody id="watering-body">
+                <tr>
+                  <th scope="row">Monday</th>
+                  <td>7-9am</td>
+                  <td>North team</td>
+                  <td>Rosa</td>
+                  <td>A1, A2, A11, B1, B2</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="notices" class="section" aria-labelledby="notices-heading">
+          <h2 id="notices-heading">Notices for members</h2>
+          <ul id="notices-list" class="notice-list">
+            <li>Water butts are refilled on Tuesday mornings.</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          Built and maintained by Asdale Dynamics, LLC. Template released under
+          the MIT License.
+        </p>
+        <p class="footer-meta">
+          Updated <span id="footer-updated">2026-04-12</span>. Plot data is
+          fictional and lives in <code>assets/js/data.js</code>.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
