@@ -77,7 +77,7 @@
   }
 
   .section {
-    margin: 4mm 0;
+    margin: 3mm 0;
     break-inside: avoid;
   }
 
@@ -111,7 +111,7 @@
   }
 
   .map-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr) 58mm;
     gap: 3mm;
   }
 
@@ -131,7 +131,7 @@
   }
 
   .map-figure svg {
-    max-height: 150mm;
+    max-height: 115mm;
     background: #ffffff;
   }
 
@@ -145,7 +145,8 @@
   }
 
   .legend {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr;
+    gap: 1.5mm;
     margin-bottom: 2mm;
   }
 
@@ -213,6 +214,7 @@
   }
 
   thead th {
+    position: static;
     background: #eeeeee;
     color: #000000;
   }

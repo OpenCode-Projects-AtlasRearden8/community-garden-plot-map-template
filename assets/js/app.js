@@ -106,14 +106,15 @@ function renderMap() {
   const width = garden.map.width;
   const height = garden.map.height;
   svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
-  svg.setAttribute("role", "img");
-  svg.setAttribute("aria-labelledby", "map-title map-desc");
+  svg.setAttribute("role", "group");
+  svg.setAttribute("aria-labelledby", "map-title");
+  svg.setAttribute("aria-describedby", "map-desc");
 
   const title = svgEl("title", { id: "map-title" });
   title.textContent = `${garden.name} plot map`;
   const desc = svgEl("desc", { id: "map-desc" });
   desc.textContent =
-    `Map of ${garden.plots.length} plots arranged in two blocks either side of a central path. ` +
+    `Map of ${garden.plots.length} plots around shared paths and facilities. ` +
     `Each plot is labelled with its plot number, holder, and crop. ` +
     `${garden.plots.filter((plot) => plot.accessible).length} plots are accessible raised beds, ` +
     `marked with an ACC badge. The assignments table below lists the same information in text.`;
@@ -138,11 +139,13 @@ function renderMap() {
     const status = STATUS_LABELS[plot.status] ? plot.status : "available";
     const group = svgEl("g", {
       class: `plot plot--${status}${plot.accessible ? " plot--accessible" : ""}`,
+      role: "img",
       tabindex: "0",
       "aria-label": describePlot(plot)
     });
-    group.append(svgEl("title", {}, []));
-    group.firstChild.textContent = describePlot(plot);
+    const plotTitle = svgEl("title");
+    plotTitle.textContent = describePlot(plot);
+    group.append(plotTitle);
 
     group.append(
       svgEl("rect", {

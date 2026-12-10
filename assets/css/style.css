@@ -393,8 +393,13 @@ button:hover {
   cursor: default;
 }
 
-.plot:focus {
+.plot:focus:not(:focus-visible) {
   outline: none;
+}
+
+.plot:focus-visible .plot__fill {
+  stroke: var(--focus);
+  stroke-width: 6;
 }
 
 .plot__fill {
